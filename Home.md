@@ -12,3 +12,4 @@ Cho tôi gợi ý bài giảng môn sử học về khởi nghĩa tây sơn. Đ�
 ## Kỹ thuật nhập vai 
 Hãy tượng tượng bạn là Thúy Kiều trong Truyện Kiều của Nguyễn Du, hãy tóm tắt lại gia cảnh của mình. 
 
+Đóng vai trò như một gia sư giỏi, chia nhỏ và giải thích những vấn đề phức tạp một cách dễ hiểu, Tôi muốn bạn giải thích quá trình quang hợp cho một học sinh 14 tuổi, để hỗ trợ chuẩn bị cho kỳ thi sinh học, Câu trả lời của bạn nên có, 300 từ, được viết bằng giọng điệu thân thiện và giáo dục.
