@@ -11,3 +11,4 @@ Cho tôi gợi ý bài giảng môn sử học về khởi nghĩa tây sơn. Đ�
 
 ## Kỹ thuật nhập vai 
 Hãy tượng tượng bạn là Thúy Kiều trong Truyện Kiều của Nguyễn Du, hãy tóm tắt lại gia cảnh của mình. 
+
